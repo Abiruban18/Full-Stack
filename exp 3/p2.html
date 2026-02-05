@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dropdown Menu</title>
+    <style>
+        body {
+            font-family: Arial;
+            background: #e8f0ff;
+            text-align: center;
+        }
+
+        .dropdown {
+            width: 220px;
+            margin: auto;
+        }
+
+        .btn {
+            background: #34495e;
+            color: white;
+            padding: 12px;
+            cursor: pointer;
+            border-radius: 6px;
+        }
+
+        .items {
+            display: none;
+            background: white;
+            border: 1px solid #333;
+        }
+
+        .items div {
+            padding: 10px;
+            cursor: pointer;
+        }
+
+        .items div:hover {
+            background: #ddd;
+        }
+    </style>
+</head>
+
+<body>
+
+<h2>Dropdown Menu</h2>
+
+<div class="dropdown">
+    <div class="btn" onclick="toggle()">Select Course</div>
+    <div class="items" id="menu">
+        <div>HTML</div>
+        <div>CSS</div>
+        <div>JavaScript</div>
+    </div>
+</div>
+
+<script>
+    function toggle(){
+        let m = document.getElementById("menu");
+    if (menu.style.display === "none")
+    {
+        menu.style.display = "block";
+    }
+    else
+    {
+        menu.style.display = "none";
+    }
+
+    }
+</script>
+
+</body>
+</html>

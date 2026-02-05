@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Form Validation</title>
+    <style>
+        body {
+            font-family: Arial;
+            background: #e6ffe6;
+            text-align: center;
+        }
+
+        input {
+            padding: 8px;
+            margin: 10px;
+        }
+
+        #error {
+            color: red;
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+
+<h2>Form Validation</h2>
+
+<form onsubmit="return validate()">
+    <input id="name" placeholder="Enter Name">
+    <br>
+    <button>Submit</button>
+</form>
+
+<p id="error"></p>
+
+<script>
+    function validate(){
+        if(document.getElementById("name").value===""){
+            document.getElementById("error").innerText="Name cannot be empty!";
+            return false;
+        }
+        return true;
+    }
+</script>
+
+</body>
+</html>

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Compare Strings</title>
+    <style>
+        body {
+            font-family: Arial;
+            background: #eef;
+            text-align: center;
+        }
+
+        button {
+            padding: 10px;
+            margin: 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+<h2>Compare String Length</h2>
+
+<button onclick="alert(comp('AB ','CD'))">AB & CD</button>
+<button onclick="alert(comp('ABC','DE'))">ABC & DE</button>
+
+<script>
+    function comp(a,b){
+        return a.length === b.length;
+    }
+</script>
+
+</body>
+</html>
