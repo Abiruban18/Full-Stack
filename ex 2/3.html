@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+.stairs {
+  position: relative;
+  height: 260px;
+  width: 300px;
+}
+
+.box {
+  padding: 10px;
+  position: absolute;
+  color: white;
+  font-weight: bold;
+}
+
+/* Different colors for each box */
+.b1 { 
+  top: 0; 
+  width: 100px; 
+  height: 60px; 
+  background-color: crimson;
+}
+
+.b2 { 
+  top: 50px; 
+  width: 180px; 
+  height: 50px; 
+  background-color: seagreen;
+}
+
+.b3 { 
+  top: 100px;  
+  width: 230px; 
+  height: 70px;
+  background-color: royalblue;
+}
+
+.b4 { 
+  top: 170px; 
+  width: 260px;
+  height: 50px; 
+  background-color: rebeccapurple;
+}
+</style>
+</head>
+<body>
+
+<div class="stairs">
+
+  <!-- Box 1: Image -->
+  <div class="box b1">
+    <img src="king.png" width="80" height="40">
+  </div>
+
+  <!-- Box 2: Sentence -->
+  <div class="box b2">
+    This is a simple sentence.
+  </div>
+
+  <!-- Box 3: Paragraph -->
+  <div class="box b3">
+    This is a paragraph. It contains multiple words and demonstrates how a paragraph looks inside a staircase layout using CSS positioning.
+  </div>
+
+  <!-- Box 4: Link -->
+  <div class="box b4">
+    <a href="https://www.google.com" target="_blank" style="color:white;">Click here to visit Google</a>
+  </div>
+
+</div>
+
+</body>
+</html>

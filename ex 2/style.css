@@ -1,0 +1,10 @@
+/* a) Font for all elements */
+*{
+    font-family:Arial, Helvetica, sans-serif;
+;
+}
+
+/* b) Background color for the webpage */
+body {
+    background-color: lightblue;
+}
